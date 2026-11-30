@@ -8,10 +8,12 @@ no randomness, no input.
 
 import os
 
-ENTRY = (
-    "Five stars for ideas, minus two for follow-through \u2014 asks me to check, "
-    "then checks my checking, then forgets he asked. \u2605\u2605\u2605\u2606\u2606"
-)
+# The review has two beats: the verdict (stars given, stars docked), then
+# the evidence (the checking loop that never ends).
+VERDICT = "Five stars for ideas, minus two for follow-through \u2014 asks me to check, "
+EVIDENCE = "then checks my checking, then forgets he asked. \u2605\u2605\u2605\u2606\u2606"
+
+ENTRY = VERDICT + EVIDENCE
 
 
 def main() -> None:
